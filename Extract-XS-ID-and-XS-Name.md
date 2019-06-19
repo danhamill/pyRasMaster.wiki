@@ -23,11 +23,14 @@ geo = parserasgeo.ParseRASGeo(geom_file)
 #Extract XS
 xs_list = geo.extract_xs()
 
+xs_name_dict = {}
 #iterate through xs_list
-for xs in xs_list :
+for xs in xs_list:
     try:
         print(xs.header.xs_id, xs.name.name.strip())
+        xs_name_dict.update({xs.header.xs_id: xs.name.name.strip()})
     except:
        print(xs.header.xs_id)
+       xs_name_dict.update({xs.header.xs_id:""})
 ```
 
