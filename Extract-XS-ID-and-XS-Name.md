@@ -24,7 +24,7 @@ geo = parserasgeo.ParseRASGeo(geom_file)
 xs_list = geo.extract_xs()
 
 #iterate through xs_list
-for xs in geo_list:
+for xs in xs_list :
     try:
         print(xs.header.xs_id, xs.name.name.strip())
     except:
